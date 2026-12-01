@@ -1,0 +1,10 @@
+#!name=古文岛VIP解锁
+#!desc=解锁古文岛 VIP/SVIP、经验、碎银、昵称与手机号
+#!author=curtinp118
+#!homepage=https://github.com/curtinp118/Surge5
+
+[Script]
+古文岛VIP解锁 = type=http-response,pattern=^https:\/\/app\d+\.guwendao\.net\/router\/user\/getUserInfo\.aspx,requires-body=1,max-size=1048576,binary-body-mode=0,timeout=888,script-path=https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/guwendao/guwendao.js
+
+[MITM]
+hostname = %APPEND% *.guwendao.net
